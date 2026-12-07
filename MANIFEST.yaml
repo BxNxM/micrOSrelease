@@ -10,4 +10,4 @@ microsctl:
         linux-arm64:
             path: dist/microsctl-linux-arm64
 micros:
-    version: 3.7.2
+    version: 3.8.0
